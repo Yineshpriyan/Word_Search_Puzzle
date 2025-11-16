@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Word Puzzle Solver",
+  "description": "An intelligent tool that uses an image of a word puzzle and a list of words to find their positions within the grid. It displays the puzzle grid and highlights the locations of the found words.",
+  "requestFramePermissions": []
+}
